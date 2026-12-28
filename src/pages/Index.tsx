@@ -29,14 +29,14 @@ const timeline = [
     title: "Doctoral Researcher, AI Governance", org: "Turku School of Economics, University of Turku", desc: (
       <>
         Researching how organisations delegate decisions to AI, oversee them and step back in. Carried out a systematic
-        literature review on AI governance, now a working paper. Funded through the <PersonLink href={RAITGO}>RAITGO</PersonLink>,{" "}
+        literature review on AI governance, now a working paper. Funded in 2026 by the <PersonLink href={RAITGO}>RAITGO</PersonLink>,{" "}
         <PersonLink href={AI4WORK}>AI4Work</PersonLink> and <PersonLink href={FLAIG}>FLAIG</PersonLink> projects.
       </>
     ),
   },
   { period: "Oct – Dec 2025", title: "Project Researcher", org: "Dept. of Management and Entrepreneurship, University of Turku", desc: "Built an API-based extraction tool and data pipeline for user dialogue data on tensions around crypto, compiled the project's methodological reference base and gathered organisational AI governance policies for analysis." },
   { period: "May – Jul 2024", title: "Learning Analytics Intern", org: "Oulu Business School, University of Oulu", desc: "Co-authored the report Advancement of Digitalization in Education, structured a MOOC on Digicampus and contributed to the digital design of two courses." },
-  { period: "2020 – 2022", title: "Marketing Analyst", org: "Course Platoon (education technology), Dhaka", desc: "Market research and analytics supporting strategy and customer acquisition." },
+  { period: "2020 – 2022", title: "Marketing Analyst", org: "Course Platoon (education technology), Dhaka", desc: "Ran an organic Facebook campaign, tracked it with Facebook's analytics and reported the results. Also did market research supporting strategy and customer acquisition." },
 ];
 
 const education = [
@@ -419,7 +419,7 @@ const Index = () => {
           <motion.h3 {...fadeUp} className="font-display font-semibold text-xl text-foreground mt-10 sm:mt-14 mb-3">Funding</motion.h3>
           <motion.p {...fadeUp} className="text-[0.9375rem] leading-relaxed text-muted-foreground">
             Doctoral funding from the RAITGO, AI4Work and FLAIG projects (2026) and the University of Turku Graduate School
-            (24 months). Tuition scholarship from the University of Oulu, 2023–2025.
+            (24 months from 2027). Tuition scholarship from the University of Oulu, 2023–2025.
           </motion.p>
         </div>
       </section>
