@@ -34,7 +34,7 @@ const timeline = [
       </>
     ),
   },
-  { period: "Oct – Dec 2025", title: "Project Researcher", org: "Dept. of Management and Entrepreneurship, University of Turku", desc: "Built an API-based extraction tool and data pipeline for user dialogue data on AI governance tensions, compiled the project's methodological reference base and gathered organisational AI governance policies for analysis." },
+  { period: "Oct – Dec 2025", title: "Project Researcher", org: "Dept. of Management and Entrepreneurship, University of Turku", desc: "Built an API-based extraction tool and data pipeline for user dialogue data on tensions around crypto, compiled the project's methodological reference base and gathered organisational AI governance policies for analysis." },
   { period: "May – Jul 2024", title: "Learning Analytics Intern", org: "Oulu Business School, University of Oulu", desc: "Co-authored the report Advancement of Digitalization in Education, structured a MOOC on Digicampus and contributed to the digital design of two courses." },
   { period: "2020 – 2022", title: "Marketing Analyst", org: "Course Platoon (education technology), Dhaka", desc: "Market research and analytics supporting strategy and customer acquisition." },
 ];
@@ -83,32 +83,38 @@ const publications: readonly Work[] = [
   },
 ];
 
-const projects = [
+type Project = { context: string; title: string; desc: string; tags: readonly string[]; href?: string };
+
+const projects: readonly Project[] = [
   {
     context: "Project Researcher, 2025",
-    title: "Collecting dialogue data on AI governance",
-    desc: "Built an API-based tool that extracts user dialogue about AI governance tensions, and gathered organisational AI policies to analyse alongside it. Delivered as code and a pipeline in Google Colab.",
-    tags: ["API data collection", "Data pipeline", "Policy analysis"],
+    title: "From Reddit threads to a research dataset",
+    desc: "Built a reusable tool that collects online discussions automatically through the Reddit API. Delivered in Google Colab, with guidance on adapting it to new topics.",
+    tags: ["API data collection", "Data pipeline", "Python"],
+    href: "/work/reddit-tool/",
   },
   {
     context: "MSc capstone project",
     title: "Reputation and trust at Osuuskauppa Arina",
-    desc: "Designed and ran a member survey with a team for the regional cooperative and analysed what lies behind customer trust. We presented the results to Arina, and the steering group, with members from Arina and the University of Oulu, accepted them.",
+    desc: "Designed and ran a member survey with a team for the regional cooperative and analysed what lies behind customer trust. We presented the results to Arina, our external case provider, and the University of Oulu steering group accepted them.",
     tags: ["Survey design", "Factor analysis", "R"],
+    href: "/work/arina/",
   },
   {
     context: "MSc thesis, grade 5/5",
     title: "What drives customer purchasing behaviour",
-    desc: "Took the Arina capstone data further, modelling how brand image shapes purchasing across 3,600 customer survey responses.",
+    desc: "Took the Arina capstone data further, modelling how brand image shapes purchasing across 3,521 customer survey responses.",
     tags: ["Structural equation modelling", "Machine learning"],
+    href: "/work/thesis/",
   },
   {
     context: "MSc team project",
     title: "Predicting nurses' stress during COVID-19",
     desc: "Predicted stress from physiological signals, testing the model on people it had not seen before.",
     tags: ["Gradient boosting", "Time-series data"],
+    href: "/work/nurses/",
   },
-] as const;
+];
 
 const areas = [
   {
@@ -332,6 +338,15 @@ const Index = () => {
                 <h3 className="mt-1 font-display text-xl sm:text-2xl font-semibold leading-snug text-foreground">{item.title}</h3>
                 <p className="mb-4 mt-2 text-[0.9375rem] leading-relaxed text-muted-foreground">{item.desc}</p>
                 <p className="mt-auto text-sm text-muted-foreground">{item.tags.join(" · ")}</p>
+                {item.href && (
+                  <a
+                    href={item.href}
+                    aria-label={`See the project: ${item.title}`}
+                    className="mt-2 inline-flex min-h-11 items-center self-start text-sm font-medium text-brand underline decoration-brand/40 underline-offset-4 hover:decoration-brand"
+                  >
+                    See the project <ArrowRight className="ml-1.5 h-4 w-4" />
+                  </a>
+                )}
               </motion.article>
             ))}
           </div>
