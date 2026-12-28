@@ -10,4 +10,4 @@ export const PROFILES = [
 ] as const;
 
 // Shown in the footer; update when the site content changes.
-export const LAST_UPDATED = "November 2026";
+export const LAST_UPDATED = "December 2026";
