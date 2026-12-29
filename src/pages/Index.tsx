@@ -36,7 +36,7 @@ const timeline = [
   },
   { period: "Oct – Dec 2025", title: "Project Researcher", org: "Dept. of Management and Entrepreneurship, University of Turku", desc: "Built an API-based extraction tool and data pipeline for user dialogue data on tensions around crypto, compiled the project's methodological reference base and gathered organisational AI governance policies for analysis." },
   { period: "May – Jul 2024", title: "Learning Analytics Intern", org: "Oulu Business School, University of Oulu", desc: "Co-authored the report Advancement of Digitalization in Education, structured a MOOC on Digicampus and contributed to the digital design of two courses." },
-  { period: "2020 – 2022", title: "Marketing Analyst", org: "Course Platoon (education technology), Dhaka", desc: "Ran an organic Facebook campaign, tracked it with Facebook's analytics and reported the results. Also did market research supporting strategy and customer acquisition." },
+  { period: "Sep 2020 – Feb 2022", title: "Marketing Analyst", org: "Course Platoon (education technology), Dhaka", desc: "Ran an organic Facebook campaign, tracked it with Facebook's analytics and reported the results. Contributed to marketing strategies that raised engagement and new customer acquisition." },
 ];
 
 const education = [
@@ -55,7 +55,7 @@ const methods = [
   "Design science research",
 ];
 
-const tools = ["Python", "R", "Power BI", "Tableau", "Excel", "SPSS"];
+const tools = ["Python", "R", "SQL", "Power BI", "Tableau", "Excel", "SPSS"];
 
 type Work = {
   // Year or status, shown in the left margin.
@@ -132,7 +132,7 @@ const areas = [
   {
     num: "03",
     title: "Business context",
-    desc: "A finance degree and two years as a marketing analyst keep my work close to how organisations actually make decisions.",
+    desc: "A finance degree and a year and a half as a marketing analyst keep my work close to how organisations actually make decisions.",
     tags: ["Finance", "Marketing analytics"],
   },
 ] as const;
@@ -432,7 +432,7 @@ const Index = () => {
           </SectionHeading>
           <motion.div {...fadeUp} className="space-y-6 text-muted-foreground leading-relaxed">
             <p>
-              I came to AI governance through data. After a BBA in Finance at the University of Dhaka and two years as a
+              I came to AI governance through data. After a BBA in Finance at the University of Dhaka and a year and a half as a
               marketing analyst, I completed an MSc in Business Analytics at the University of Oulu. Building predictive models
               there made me curious about the decisions around them: who relies on them, who checks them, and who is
               accountable when they are wrong.
